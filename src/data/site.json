@@ -1,0 +1,255 @@
+{
+  "folder": "Electronics",
+  "slug": "electronics",
+  "brand": "CIRCUIT",
+  "niche": "Electronics",
+  "slogan": "Better tech. Better days.",
+  "line": "Beautifully useful devices, selected for real life.",
+  "about": "Circuit is a fictional technology shop where considered design meets everyday performance.",
+  "tone": "tech",
+  "colors": [
+    "#eef3f7",
+    "#122132",
+    "#2769a7",
+    "#d7e6f1"
+  ],
+  "hero": "/media/hero.jpg",
+  "categories": [
+    {
+      "name": "Audio",
+      "slug": "audio",
+      "image": "/media/category-0.svg",
+      "description": "Explore our audio edit."
+    },
+    {
+      "name": "Computing",
+      "slug": "computing",
+      "image": "/media/category-1.svg",
+      "description": "Explore our computing edit."
+    },
+    {
+      "name": "Cameras",
+      "slug": "cameras",
+      "image": "/media/category-2.svg",
+      "description": "Explore our cameras edit."
+    },
+    {
+      "name": "Smart Home",
+      "slug": "smart-home",
+      "image": "/media/category-3.svg",
+      "description": "Explore our smart home edit."
+    },
+    {
+      "name": "Gaming",
+      "slug": "gaming",
+      "image": "/media/category-4.svg",
+      "description": "Explore our gaming edit."
+    },
+    {
+      "name": "Accessories",
+      "slug": "accessories",
+      "image": "/media/category-5.svg",
+      "description": "Explore our accessories edit."
+    }
+  ],
+  "products": [
+    {
+      "name": "Studio Wireless Headphones",
+      "slug": "studio-wireless-headphones",
+      "category": "audio",
+      "price": 189,
+      "oldPrice": 227,
+      "badge": "Best seller",
+      "image": "/media/product-0.svg",
+      "description": "A considered studio wireless headphones for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Pocket Speaker Mini",
+      "slug": "pocket-speaker-mini",
+      "category": "audio",
+      "price": 79,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-1.svg",
+      "description": "A considered pocket speaker mini for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Airbook Pro 14",
+      "slug": "airbook-pro-14",
+      "category": "computing",
+      "price": 1199,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-2.svg",
+      "description": "A considered airbook pro 14 for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Desk Hub Dock",
+      "slug": "desk-hub-dock",
+      "category": "computing",
+      "price": 129,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-3.svg",
+      "description": "A considered desk hub dock for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Everyday Mirrorless Camera",
+      "slug": "everyday-mirrorless-camera",
+      "category": "cameras",
+      "price": 699,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-4.svg",
+      "description": "A considered everyday mirrorless camera for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Instant Print Camera",
+      "slug": "instant-print-camera",
+      "category": "cameras",
+      "price": 129,
+      "oldPrice": 155,
+      "badge": "Best seller",
+      "image": "/media/product-5.svg",
+      "description": "A considered instant print camera for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Ambient Light Bar",
+      "slug": "ambient-light-bar",
+      "category": "smart-home",
+      "price": 89,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-6.svg",
+      "description": "A considered ambient light bar for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Smart Home Sensor",
+      "slug": "smart-home-sensor",
+      "category": "smart-home",
+      "price": 59,
+      "oldPrice": null,
+      "badge": "New",
+      "image": "/media/product-7.svg",
+      "description": "A considered smart home sensor for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Wireless Controller",
+      "slug": "wireless-controller",
+      "category": "gaming",
+      "price": 99,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-8.svg",
+      "description": "A considered wireless controller for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Gaming Desk Mat",
+      "slug": "gaming-desk-mat",
+      "category": "gaming",
+      "price": 39,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-9.svg",
+      "description": "A considered gaming desk mat for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Magnetic Charger",
+      "slug": "magnetic-charger",
+      "category": "accessories",
+      "price": 49,
+      "oldPrice": 59,
+      "badge": "Best seller",
+      "image": "/media/product-10.svg",
+      "description": "A considered magnetic charger for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    },
+    {
+      "name": "Travel Cable Kit",
+      "slug": "travel-cable-kit",
+      "category": "accessories",
+      "price": 29,
+      "oldPrice": null,
+      "badge": null,
+      "image": "/media/product-11.svg",
+      "description": "A considered travel cable kit for everyday use. Crafted for the moments that matter.",
+      "details": [
+        "Thoughtfully selected materials",
+        "Designed for everyday use",
+        "A modern essential for your collection"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is this a real online store?",
+      "a": "This is a storefront demo with sample products and prices. Checkout and account screens are for demonstration only."
+    },
+    {
+      "q": "Can I place an order?",
+      "a": "You can explore the cart and checkout flow, but no payment or order is submitted."
+    },
+    {
+      "q": "Are these product images and details final?",
+      "a": "No. Product names, prices, and artwork are placeholder content for this niche storefront."
+    },
+    {
+      "q": "How can I contact the store?",
+      "a": "Use the contact page to preview the form. Messages are not sent from this demo."
+    }
+  ]
+}
