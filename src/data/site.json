@@ -18,37 +18,37 @@
     {
       "name": "Audio",
       "slug": "audio",
-      "image": "/media/category-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "Explore our audio edit."
     },
     {
       "name": "Computing",
       "slug": "computing",
-      "image": "/media/category-1.svg",
+      "image": "/media/edit-1.webp",
       "description": "Explore our computing edit."
     },
     {
       "name": "Cameras",
       "slug": "cameras",
-      "image": "/media/category-2.svg",
+      "image": "/media/edit-2.webp",
       "description": "Explore our cameras edit."
     },
     {
       "name": "Smart Home",
       "slug": "smart-home",
-      "image": "/media/category-3.svg",
+      "image": "/media/edit-3.webp",
       "description": "Explore our smart home edit."
     },
     {
       "name": "Gaming",
       "slug": "gaming",
-      "image": "/media/category-4.svg",
+      "image": "/media/edit-4.webp",
       "description": "Explore our gaming edit."
     },
     {
       "name": "Accessories",
       "slug": "accessories",
-      "image": "/media/category-5.svg",
+      "image": "/media/edit-5.webp",
       "description": "Explore our accessories edit."
     }
   ],
@@ -60,7 +60,7 @@
       "price": 189,
       "oldPrice": 227,
       "badge": "Best seller",
-      "image": "/media/product-0.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered studio wireless headphones for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -75,7 +75,7 @@
       "price": 79,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-1.svg",
+      "image": "/media/edit-0.webp",
       "description": "A considered pocket speaker mini for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -90,7 +90,7 @@
       "price": 1199,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-2.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered airbook pro 14 for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -105,7 +105,7 @@
       "price": 129,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-3.svg",
+      "image": "/media/edit-1.webp",
       "description": "A considered desk hub dock for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -120,7 +120,7 @@
       "price": 699,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-4.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered everyday mirrorless camera for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -135,7 +135,7 @@
       "price": 129,
       "oldPrice": 155,
       "badge": "Best seller",
-      "image": "/media/product-5.svg",
+      "image": "/media/edit-2.webp",
       "description": "A considered instant print camera for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -150,7 +150,7 @@
       "price": 89,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-6.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered ambient light bar for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -165,7 +165,7 @@
       "price": 59,
       "oldPrice": null,
       "badge": "New",
-      "image": "/media/product-7.svg",
+      "image": "/media/edit-3.webp",
       "description": "A considered smart home sensor for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -180,7 +180,7 @@
       "price": 99,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-8.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered wireless controller for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -195,7 +195,7 @@
       "price": 39,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-9.svg",
+      "image": "/media/edit-4.webp",
       "description": "A considered gaming desk mat for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -210,7 +210,7 @@
       "price": 49,
       "oldPrice": 59,
       "badge": "Best seller",
-      "image": "/media/product-10.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered magnetic charger for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
@@ -225,7 +225,7 @@
       "price": 29,
       "oldPrice": null,
       "badge": null,
-      "image": "/media/product-11.svg",
+      "image": "/media/edit-5.webp",
       "description": "A considered travel cable kit for everyday use. Crafted for the moments that matter.",
       "details": [
         "Thoughtfully selected materials",
